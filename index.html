@@ -1,25 +1,473 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Eryka Rimacuna | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página personal de Eryka Rimacuna, con proyectos de IA, visión por computador, desarrollo web, Unity y robótica.">
+  <meta name="theme-color" content="#f5f8f3">
+  <meta property="og:title" content="Eryka Rimacuna | Proyectos">
+  <meta property="og:description" content="Proyectos de IA, visión por computador, desarrollo web, Unity y robótica.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/149173222?v=4">
+  <title>Eryka Rimacuna | Proyectos</title>
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/149173222?v=4">
+  <link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/149173222?v=4">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Eryka Rimacuna</h1>
-  <p>Computer Engineer focused on AI, Computer Vision, Robotics and Full-Stack Development.</p>
+  <div class="site-shell">
+    <header class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#top" aria-label="Inicio">
+        <span class="brand-mark">ER</span>
+        <span>Eryka Rimacuna</span>
+      </a>
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
 
-  <h2>Projects</h2>
+    <main id="top">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Python & Software Development | Data Engineer</p>
+          <h1 id="hero-title">Eryka Rimacuna</h1>
+          <p class="hero-copy">
+            Soy ingeniera informática y me muevo entre IA, visión por computador,
+            desarrollo full-stack y robótica. Me gusta construir cosas que pueda probar,
+            romper, mejorar y dejar funcionando, desde modelos hasta interfaces.
+          </p>
+          <div class="hero-actions" aria-label="Enlaces principales">
+            <a class="button" href="mailto:erikarimacuna@gmail.com">Contactar</a>
+            <a class="button secondary" href="CV_Eryka_Rimacuna.pdf" download>Descargar CV</a>
+            <a class="button secondary" href="https://github.com/Eryka-R" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
 
-  <h3>Prostate Cancer Classification</h3>
-  <p>Bayesian Neural Networks for medical image classification with predictive uncertainty.</p>
-  <a href="https://github.com/Eryka-R/Prostate-Cancer-Classification-with-Bayesian-Neural-Networks-and-Predictive-Uncertainty">View on GitHub</a>
+        <aside class="profile-panel" aria-label="Perfil de Eryka">
+          <div class="portrait-wrap">
+            <img src="https://avatars.githubusercontent.com/u/149173222?v=4" alt="Foto de perfil de Eryka Rimacuna">
+          </div>
+          <div class="profile-content">
+            <h2>Aprendo mejor construyendo</h2>
+            <p>
+              Me interesa trabajar cerca de problemas reales, con equipos donde pueda preguntar,
+              aportar, iterar y aprender también de las decisiones que hay detrás del código.
+            </p>
+          </div>
+        </aside>
+      </section>
 
-  <h3>Daily Notes</h3>
-  <p>Full-stack notes app with React, Express, PostgreSQL, Docker and authentication.</p>
-  <a href="https://github.com/Eryka-R/Daily-Notes">View on GitHub</a>
+      <section id="proyectos">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Trabajo</p>
+              <h2>Proyectos destacados</h2>
+            </div>
+            <p>
+              Estos son algunos de los proyectos donde más he aprendido: entrenando modelos,
+              diseñando APIs, montando interfaces, preparando entornos y creando pequeñas
+              experiencias interactivas.
+            </p>
+          </div>
 
-  <h3>Little Dino Quest</h3>
-  <p>2D Unity platformer demo with enemies, traps, checkpoints, UI and dialogue systems.</p>
-  <a href="https://github.com/Eryka-R/Game-Unity">View on GitHub</a>
+          <div class="project-cases" aria-label="Detalle de proyectos">
+            <article class="case-card">
+              <div class="case-media" aria-label="Capturas de Daily Notes">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Daily-Notes/main/Screenshots/Calendar.png" alt="Vista de calendario de Daily Notes" loading="lazy">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Daily-Notes/main/Screenshots/Create_new_note.png" alt="Modal para crear una nota en Daily Notes" loading="lazy">
+              </div>
+              <div class="case-content">
+                <p class="project-meta">Full-stack | Aplicación web</p>
+                <h3>Daily Notes</h3>
+                <p>
+                  Una app de notas pensada para organizar el día a día: calendario,
+                  autenticación, búsqueda, notas compartidas y un entorno local reproducible
+                  con Docker.
+                </p>
+                <h4>Qué hice</h4>
+                <ul class="case-list">
+                  <li><strong>Frontend:</strong> interfaz en React con rutas, formularios, calendario, modales y estilos con Tailwind CSS.</li>
+                  <li><strong>Backend:</strong> API en Express con validación, autenticación mediante cookies HTTP-only y gestión de usuarios/notas.</li>
+                  <li><strong>Base de datos:</strong> PostgreSQL con migraciones, búsqueda full-text en español, `unaccent` y similitud por trigramas.</li>
+                  <li><strong>Despliegue local:</strong> servicios separados con Docker Compose, Nginx y configuración opcional con Caddy.</li>
+                </ul>
+                <ul class="tag-list" aria-label="Tecnologías Daily Notes">
+                  <li>React</li>
+                  <li>Express</li>
+                  <li>PostgreSQL</li>
+                  <li>Docker</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Daily-Notes" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <div class="case-media" aria-label="Resultados del proyecto de IA médica">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Prostate-Cancer-Classification-with-Bayesian-Neural-Networks-and-Predictive-Uncertainty/main/Test/test_one_layer_0_6/fc_confusion_matrix_normalized.png" alt="Matriz de confusión normalizada del modelo bayesiano" loading="lazy">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Prostate-Cancer-Classification-with-Bayesian-Neural-Networks-and-Predictive-Uncertainty/main/Test/test_one_layer_0_6/uncertainty_0_6.png" alt="Gráfica de incertidumbre predictiva del modelo" loading="lazy">
+              </div>
+              <div class="case-content">
+                <p class="project-meta">TFG | IA médica</p>
+                <h3>Clasificación de cáncer de próstata</h3>
+                <p>
+                  Mi Trabajo de Fin de Grado: clasificación de imágenes histológicas
+                  incorporando incertidumbre para saber cuándo el modelo está menos seguro.
+                </p>
+                <h4>Qué hice</h4>
+                <ul class="case-list">
+                  <li><strong>Modelo:</strong> uso de activaciones de EfficientNet como descriptores de imagen y entrenamiento de una capa bayesiana de clasificación.</li>
+                  <li><strong>Incertidumbre:</strong> varias pasadas estocásticas para estimar confianza de las predicciones y detectar casos ambiguos.</li>
+                  <li><strong>Evaluación:</strong> comparación con baseline determinista, matriz de confusión, métricas por clase y análisis de incertidumbre.</li>
+                  <li><strong>Resultado:</strong> mejora de precisión al filtrar muestras de alta incertidumbre antes de reentrenar el modelo.</li>
+                </ul>
+                <ul class="tag-list" aria-label="Tecnologías TFG">
+                  <li>Python</li>
+                  <li>PyTorch</li>
+                  <li>EfficientNet</li>
+                  <li>Bayesian Neural Networks</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Prostate-Cancer-Classification-with-Bayesian-Neural-Networks-and-Predictive-Uncertainty" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </div>
+            </article>
+
+            <article class="case-card">
+              <div class="case-media" aria-label="Capturas de Little Dino Quest">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Game-Unity/main/Readme/Level1.png" alt="Nivel principal de Little Dino Quest" loading="lazy">
+                <img src="https://raw.githubusercontent.com/Eryka-R/Game-Unity/main/Readme/Level1_enemy.png" alt="Nivel con enemigo en Little Dino Quest" loading="lazy">
+              </div>
+              <div class="case-content">
+                <p class="project-meta">Unity | Demo 2D</p>
+                <h3>Little Dino Quest</h3>
+                <p>
+                  Un pequeño plataformas 2D en Unity, con un primer nivel jugable y sistemas
+                  que fui dejando preparados para poder ampliar enemigos, trampas y diálogos.
+                </p>
+                <h4>Qué hice</h4>
+                <ul class="case-list">
+                  <li><strong>Jugador:</strong> movimiento 2D, salto, detección de suelo, ataque con proyectiles, vida, daño y respawn.</li>
+                  <li><strong>Nivel:</strong> habitaciones, puertas, cámara por salas, checkpoints, cofres, monedas, trampas y pantalla de victoria.</li>
+                  <li><strong>Enemigos:</strong> patrulla, detección del jugador, ataques cuerpo a cuerpo y ataques a distancia.</li>
+                  <li><strong>UI y audio:</strong> menú principal, pausa, opciones, instrucciones, diálogos cargados desde texto y control de música/efectos.</li>
+                </ul>
+                <ul class="tag-list" aria-label="Tecnologías Little Dino Quest">
+                  <li>Unity</li>
+                  <li>C#</li>
+                  <li>URP 2D</li>
+                  <li>Input System</li>
+                  <li>TextMesh Pro</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Game-Unity" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="other-projects">
+            <div class="section-head compact">
+              <div>
+                <p class="section-kicker">Más trabajo</p>
+                <h2>Otros proyectos</h2>
+              </div>
+              <p>
+                Otros repositorios donde he practicado visión, SLAM, imagen computacional,
+                aprendizaje automático, realidad virtual y desarrollo móvil.
+              </p>
+            </div>
+
+            <div class="other-project-grid">
+              <article class="other-project-card">
+                <p class="project-meta">Visión por computador | Python</p>
+                <h3>Computer Vision 2025/26</h3>
+                <p>
+                  Prácticas y proyecto final con geometría proyectiva, matching, RANSAC,
+                  triangulación, bundle adjustment y reconstrucción 3D sparse.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías Computer Vision">
+                  <li>Python</li>
+                  <li>OpenCV</li>
+                  <li>PyTorch</li>
+                  <li>COLMAP</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Computer_Vision_2526" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+
+              <article class="other-project-card">
+                <p class="project-meta">SLAM | MATLAB / C++</p>
+                <h3>SLAM Practices</h3>
+                <p>
+                  Prácticas de localización y mapeado simultáneos: SLAM 1D, asociación
+                  de datos 2D y pipeline Mini-SLAM para tracking y mapping visual.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías SLAM">
+                  <li>MATLAB</li>
+                  <li>C++</li>
+                  <li>OpenCV</li>
+                  <li>CMake</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Simultaneous-Localization_and_Mapping_Practicas" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+
+              <article class="other-project-card">
+                <p class="project-meta">Computational Imaging | MATLAB</p>
+                <h3>Computational Imaging Labs</h3>
+                <p>
+                  Prácticas de pipeline de cámara, deblurring con coded apertures,
+                  HDR/tone mapping y reconstrucción 3D non-line-of-sight.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías Computational Imaging">
+                  <li>MATLAB</li>
+                  <li>Image Processing</li>
+                  <li>HDR</li>
+                  <li>NLOS</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Computational_Imaging_Practicas" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+
+              <article class="other-project-card">
+                <p class="project-meta">Machine learning | Notebooks</p>
+                <h3>Machine Learning Practices</h3>
+                <p>
+                  Colección de prácticas con aprendizaje supervisado, procesos gaussianos,
+                  reinforcement learning, CNNs, autoencoders y visualización de modelos.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías Machine Learning">
+                  <li>Python</li>
+                  <li>Jupyter</li>
+                  <li>PyTorch</li>
+                  <li>TensorFlow</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Machine_Learning_Practicas" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+
+              <article class="other-project-card">
+                <p class="project-meta">Realidad virtual | Unity</p>
+                <h3>Virtual Reality Practices</h3>
+                <p>
+                  Prácticas con visualización 360, escenas sintéticas, shaders,
+                  interacción XR, teleportación y prototipo de arquería en Unity.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías Virtual Reality">
+                  <li>Unity</li>
+                  <li>C#</li>
+                  <li>XR Toolkit</li>
+                  <li>Shaders</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Virtual_Reality_Practicas" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+
+              <article class="other-project-card">
+                <p class="project-meta">Android | App personal</p>
+                <h3>Listify</h3>
+                <p>
+                  Aplicación Android para crear, editar, importar y exportar listas
+                  genéricas, con persistencia local y opción de compartir texto.
+                </p>
+                <ul class="tag-list" aria-label="Tecnologías Listify">
+                  <li>Android</li>
+                  <li>Persistencia local</li>
+                  <li>Share sheet</li>
+                  <li>Mobile</li>
+                </ul>
+                <a class="project-link" href="https://github.com/Eryka-R/Listify" target="_blank" rel="noreferrer">Ver repositorio</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experiencia">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Trayectoria</p>
+              <h2>Experiencia y formación</h2>
+            </div>
+            <p>
+              Un resumen de mi recorrido académico y de las prácticas en las que he podido
+              llevar lo aprendido a proyectos de empresa.
+            </p>
+          </div>
+
+          <div class="experience-layout">
+            <div class="timeline-board" aria-label="Línea temporal interactiva">
+              <div class="timeline-scroll">
+                <div class="timeline-canvas">
+                  <div class="timeline-scale" aria-hidden="true">
+                    <span class="scale-spacer"></span>
+                    <span>2014</span>
+                    <span>2015</span>
+                    <span>2016</span>
+                    <span>2017</span>
+                    <span>2018</span>
+                    <span>2019</span>
+                    <span>2020</span>
+                    <span>2021</span>
+                    <span>2022</span>
+                    <span>2023</span>
+                    <span>2024</span>
+                    <span>2025</span>
+                    <span>2026</span>
+                    <span>2027</span>
+                  </div>
+
+                  <div class="timeline-lane">
+                    <div class="lane-label">Formación</div>
+                    <div class="lane-track">
+                      <button class="timeline-bar" type="button" data-item="secundaria" style="--start: 0%; --span: 30.77%; --bar-color: #cfe6dc;">
+                        Secundaria | Colegio Villa Cruz
+                      </button>
+                      <button class="timeline-bar" type="button" data-item="bachillerato" style="--start: 30.77%; --span: 15.38%; --bar-color: #cfe6dc;">
+                        Bachillerato de Ciencias
+                      </button>
+                      <button class="timeline-bar is-active" type="button" data-item="grado" style="--start: 46.15%; --span: 30.77%; --bar-color: #cfe6dc;">
+                        Grado en Ingeniería Informática
+                      </button>
+                      <button class="timeline-bar" type="button" data-item="master" style="--start: 76.92%; --span: 15.38%; --bar-color: #cfe6dc;">
+                        Máster en Robótica, Gráficos y Visión
+                      </button>
+                    </div>
+                  </div>
+
+
+                  <div class="timeline-lane">
+                    <div class="lane-label">Prácticas</div>
+                    <div class="lane-track">
+                      <button class="timeline-bar" type="button" data-item="fujikura" style="--start: 73.08%; --span: 4.62%; --bar-color: #f4c7b8;">
+                        Fujikura
+                      </button>
+                      <button class="timeline-bar" type="button" data-item="bsh" style="--start: 85.90%; --span: 6.41%; --bar-color: #f4c7b8;">
+                        BSH
+                      </button>
+                      <button class="timeline-bar" type="button" data-item="kpmg" style="--start: 95.51%; --span: 2.57%; --bar-color: #f4c7b8;">
+                        KPMG
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="timeline-lane">
+                    <div class="lane-label">Logro</div>
+                    <div class="lane-track">
+                      <button class="timeline-bar" type="button" data-item="premio" style="--start: 88.46%; --span: 3.85%; --bar-color: #f5b6c8;">
+                        Premio TFG
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-legend" aria-label="Leyenda">
+                <span class="legend-item"><span class="legend-swatch" style="background: #cfe6dc;"></span>Formación</span>
+                <span class="legend-item"><span class="legend-swatch" style="background: #f4c7b8;"></span>Empresa</span>
+                <span class="legend-item"><span class="legend-swatch" style="background: #f5b6c8;"></span>Logro</span>
+              </div>
+              <p class="timeline-note">
+                Selecciona para ver el detalle. Desplaza hacia la izquierda para ver las etapas.
+              </p>
+            </div>
+
+            <aside class="experience-detail" aria-live="polite" aria-label="Detalle del periodo seleccionado">
+              <p class="detail-type" id="detail-type">Formación</p>
+              <h3 id="detail-title">Grado en Ingeniería Informática</h3>
+              <p class="detail-date" id="detail-date">Universidad de Zaragoza | 2020 - 2024</p>
+              <p class="detail-text" id="detail-text">
+                Aquí construí mi base en programación, bases de datos y desarrollo de software.
+                Después fui orientándome cada vez más hacia aprendizaje automático y visión por computador.
+              </p>
+              <ul class="detail-tags" id="detail-tags">
+                <li>Ingeniería informática</li>
+                <li>Programación</li>
+                <li>Bases de datos</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="stack">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Conocimientos</p>
+              <h2>Stack técnico</h2>
+            </div>
+            <p>
+              Estas son las tecnologías que más he usado en proyectos, prácticas y trabajos
+              académicos. Me interesa entender cómo se construye algo, pero también para qué
+              se va a usar.
+            </p>
+          </div>
+
+          <div class="knowledge-board">
+            <div class="filter-row" aria-label="Filtrar conocimientos">
+              <button class="filter-button is-active" type="button" data-filter="all">Todo</button>
+              <button class="filter-button" type="button" data-filter="lenguajes">Lenguajes</button>
+              <button class="filter-button" type="button" data-filter="software">Software</button>
+              <button class="filter-button" type="button" data-filter="web">Web</button>
+              <button class="filter-button" type="button" data-filter="ia">IA</button>
+              <button class="filter-button" type="button" data-filter="datos">Datos</button>
+              <button class="filter-button" type="button" data-filter="devops">DevOps</button>
+              <button class="filter-button" type="button" data-filter="interactivo">Interactivo</button>
+            </div>
+
+            <div class="knowledge-cloud" aria-label="Nube de conocimientos">
+              <span class="skill-chip" data-categories="lenguajes software ia datos" style="--chip-color: #cfe6dc; --chip-size: 1.22rem;">Python</span>
+              <span class="skill-chip" data-categories="lenguajes software" style="--chip-color: #eef6ef;">Java</span>
+              <span class="skill-chip" data-categories="lenguajes software interactivo" style="--chip-color: #eef6ef;">C++</span>
+              <span class="skill-chip" data-categories="lenguajes interactivo software" style="--chip-color: #d9d4f6;">C#</span>
+              <span class="skill-chip" data-categories="lenguajes web" style="--chip-color: #f4c7b8;">JavaScript</span>
+              <span class="skill-chip" data-categories="ia" style="--chip-color: #cfe6dc; --chip-size: 1.16rem;">PyTorch</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8; --chip-size: 1.12rem;">React</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8;">HTML</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8;">CSS</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8;">Node.js</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8;">Express</span>
+              <span class="skill-chip" data-categories="web" style="--chip-color: #f4c7b8;">Tailwind CSS</span>
+              <span class="skill-chip" data-categories="datos" style="--chip-color: #f0dc9d;">PostgreSQL</span>
+              <span class="skill-chip" data-categories="datos" style="--chip-color: #f0dc9d;">MySQL</span>
+              <span class="skill-chip" data-categories="datos" style="--chip-color: #f0dc9d;">Oracle</span>
+              <span class="skill-chip" data-categories="devops" style="--chip-color: #b9dce8;">Docker</span>
+              <span class="skill-chip" data-categories="devops" style="--chip-color: #b9dce8;">Kubernetes</span>
+              <span class="skill-chip" data-categories="devops software" style="--chip-color: #b9dce8;">Git</span>
+              <span class="skill-chip" data-categories="devops software" style="--chip-color: #b9dce8;">Linux</span>
+              <span class="skill-chip" data-categories="interactivo" style="--chip-color: #d9d4f6; --chip-size: 1.14rem;">Unity</span>
+            </div>
+
+            <p class="knowledge-note">
+              Puedes filtrar por área para ver mejor cómo se agrupan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="wrap">
+          <div class="contact">
+            <div>
+              <p class="section-kicker">Contacto</p>
+              <h2>¿Hablamos?</h2>
+              <p>
+                Si crees que mi perfil puede encajar en una oportunidad o quieres preguntarme
+                algo sobre alguno de mis proyectos, puedes escribirme por email o LinkedIn.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a class="button" href="mailto:erikarimacuna@gmail.com">Email</a>
+              <a class="button secondary" href="https://github.com/Eryka-R" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="button secondary" href="https://linkedin.com/in/eryka-r-6a59bb27a/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span>© 2026 Eryka Rimacuna. Sitio publicado con GitHub Pages.</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
